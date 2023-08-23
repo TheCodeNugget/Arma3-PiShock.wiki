@@ -12,7 +12,7 @@ The latest *stable* release is available [here](https://github.com/TheCodeNugget
 You'll need a PiShock and a PiShock Account available [here](https://pishock.com/#/)
 
 Usage:
-* [Setup and Usage](Setup and Usage)
+* [Setup and Usage](Setup-and-Usage)
 * [Bugs and issues](https://github.com/TheCodeNugget/Arma3-PiShock/issues)
 
 Download:
@@ -25,7 +25,6 @@ The primary intention of this mod is to integrate PiShocks to arma for local use
 
 You are allowed to download the binaries and use them in your own mods, as long as you properly attribute and credit either me or this github repository.
 
-* [Functions Reference](Functions Reference)
-* [Extension Reference](Extension Reference)
-* [Requesting new functionality](Requesting-new-functionality)
+* [Functions Reference](Functions-Reference)
+* [Extension Reference](Extension-Reference)
 * [Changelog](https://github.com/TheCodeNugget/Arma3-PiShock/releases)
