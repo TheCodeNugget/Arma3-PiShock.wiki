@@ -1,0 +1,31 @@
+# *Arma 3 PiShock: Your Very Own Zeus Bolt*
+![ArmA_3_Logo_Black_Transparent_SVG](https://github.com/TheCodeNugget/Arma3-PiShock/assets/95768094/70a30a46-9467-4a40-912b-121c5a4b9cd4)
+
+## Availability
+
+The latest *stable* release is available [here](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
+
+## Documentation
+
+### For Players
+
+You'll need a PiShock and a PiShock Account available [here](https://pishock.com/#/)
+
+Usage:
+* [Setup and Usage](Setup and Usage)
+* [Bugs and issues](https://github.com/TheCodeNugget/Arma3-PiShock/issues)
+
+Download:
+ * [GitHub](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
+ * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3024239355)
+
+### For Addon-makers
+
+The primary intention of this mod is to integrate PiShocks to arma for local use. The In-game and Extension functions were written with that in mind. However, it is possible to trigger shocks remotely by using remoteExec. _**While measures were taken to ensure this only happens with the consent and allowance receiving party, please do not rely explicitly on the code alone.**_
+
+You are allowed to download the binaries and use them in your own mods, as long as you properly attribute and credit either me or this github repository.
+
+* [Functions Reference](Functions Reference)
+* [Extension Reference](Extension Reference)
+* [Requesting new functionality](Requesting-new-functionality)
+* [Changelog](https://github.com/TheCodeNugget/Arma3-PiShock/releases)
