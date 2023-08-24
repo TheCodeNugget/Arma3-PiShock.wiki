@@ -29,4 +29,5 @@ You are allowed to download the binaries and use them in your own mods, as long 
 
 * [Functions Reference](Functions-Reference)
 * [Extension Reference](Extension-Reference)
+* [Requesting New Functions](Requesting-New-Functions)
 * [Changelog](https://github.com/TheCodeNugget/Arma3-PiShock/releases)
