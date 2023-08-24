@@ -16,8 +16,8 @@ Usage:
 * [Bugs and issues](https://github.com/TheCodeNugget/Arma3-PiShock/issues)
 
 Download:
- * [GitHub](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
  * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3024239355)
+ * [GitHub](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
 
 ### For Addon-makers
 
