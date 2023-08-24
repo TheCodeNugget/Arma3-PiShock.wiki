@@ -13,6 +13,8 @@ You will need the following.
    * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3024239355)
    * [Github Repository](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
 
+4. Disable Battleye: Extension is not yet whitelisted by battleye.
+
 # Settings
 ## Known Issues
 * CBA Keybindings and Settings require a mission to be initialized to function properly. You can achieve this by opening up the editor.
