@@ -23,7 +23,7 @@ Download:
 
 The primary intention of this mod is to integrate PiShocks to arma for local use. The In-game and Extension functions were written with that in mind. However, it is possible to trigger shocks remotely by using remoteExec. _**While measures were taken to ensure this only happens with the consent and allowance receiving party, please do not rely explicitly on the code alone.**_
 
-You are allowed to download the binaries and use them in your own mods, as long as you properly attribute and credit either me or this github repository.
+You are allowed to download the binaries and use them in your own mods, as long as you properly attribute and credit me and link this github repository.
 
 * [Functions Reference](Functions-Reference)
 * [Extension Reference](Extension-Reference)
