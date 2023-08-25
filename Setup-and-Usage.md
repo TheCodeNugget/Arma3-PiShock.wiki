@@ -19,6 +19,7 @@ You will need the following.
 ## Known Issues
 * CBA Keybindings and Settings require a mission to be initialized to function properly. You can achieve this by opening up the editor.
 * Binding Multiple PiShock Commands to the same eventhandler will cause only one to execute.
+* The mod is not whitelisted by battleeye at this time, launch the game with battleeye turned off.
 
 ## Editing Settings
 **_While editing settings do so on the Server Tab, these will be your client settings when joining servers._**
