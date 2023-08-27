@@ -94,5 +94,5 @@ The API Responses are displayed to you in the following format
 | Device currently not connected.                            | The PiShock is offline.                                                                                                   |
 | This share code has already been used by somebody else.    | Someone (or something) else is using the specified share code. Generate a new one.                                        |
 | Unknown Op, use 0 for shock, 1 for vibrate and 2 for beep. | Invalid Op code specified. Must be 0, 1, or 2. (You should not be getting this, included here for documentation purposes)                                                                            |
-| Intensity must be between 0 and {maxint}                   | The specified intensity was outside the permitted range. (You should not be getting this, included here for documentation purposes)                                                                 |
-| Duration must be between 1 and {maxdur}                    | The specified duration was outside the permitted range. (You should not be getting this, included here for documentation purposes)                                                                  |
+| Intensity must be between 0 and {maxint}                   | The specified intensity was outside the range set for the sharecode. |
+| Duration must be between 1 and {maxdur}                    | The specified duration was outside the range set for the sharecode. |
