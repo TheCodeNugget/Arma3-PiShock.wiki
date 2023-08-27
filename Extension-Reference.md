@@ -4,7 +4,7 @@ If you're planning to use Arma 3 PiShock as a basis/dependency to what you're pl
 However, if you're planning to take the binaries and use them in your own mod, go right ahead.
 
 # Introduction
-Before writing extensions BI requests you to ask yourself the question _is SQF unable to fulfill your needs?_
+Before writing extensions BI requests that you to ask yourself the question _is SQF unable to fulfill your needs?_
 
 Unfortunately, you can not make API calls over SQF and even if you were able to, you still need to create threads to ensure that the game doesn't freeze while waiting. While most of the logic of the mod is handled in game with SQF, the final transmit/receive stage is handled by the extension.
 
