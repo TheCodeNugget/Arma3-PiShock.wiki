@@ -1,10 +1,6 @@
 # *Arma 3 PiShock: Your Very Own Zeus Bolt*
 ![ArmA_3_Logo_Black_Transparent_SVG](https://github.com/TheCodeNugget/Arma3-PiShock/assets/95768094/70a30a46-9467-4a40-912b-121c5a4b9cd4)
 
-## Availability
-
-The latest *stable* release is available [here](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
-
 ## Documentation
 
 ### For Players
