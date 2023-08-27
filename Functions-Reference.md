@@ -98,10 +98,14 @@ NUG_response_display   | Bool    | Enable for response display.
 # Internal Functions
 The following functions were created for internal use only, as such will not be documented at this time.
 
-NUG_fnc_shockEH_handler
+* NUG_fnc_shockEH_handler
 
-NUG_fnc_vibrateEH_handler
+* NUG_fnc_vibrateEH_handler
 
-NUG_fnc_beepEH_handler
+* NUG_fnc_beepEH_handler
 
-NUG_fnc_APIResponseDisplay_handler
+* NUG_fnc_APIResponseDisplay_handler
+
+* NUG_fnc_killswitch_handler
+
+* NUG_fnc_allowRE_handler
