@@ -13,13 +13,13 @@ You will need the following.
    * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3024239355)
    * [Github Repository](https://github.com/TheCodeNugget/Arma3-PiShock/releases/latest)
 
-4. Disable Battleye: Extension is not yet whitelisted by battleye.
+4. Disable Battleye: Extension is not yet whitelisted by BattlEye.
 
 # Settings
 ## Known Issues
 * CBA Keybindings and Settings require a mission to be initialized to function properly. You can achieve this by opening up the editor.
 * Binding Multiple PiShock Commands to the same eventhandler will cause only one to execute.
-* The mod is not whitelisted by battleeye at this time, launch the game with battleeye turned off.
+* The mod is not whitelisted by battleeye at this time, launch the game with BattlEye turned **off**.
 
 ## Editing Settings
 **_While editing settings do so on the Server Tab, these will be your client settings when joining servers._**
@@ -70,7 +70,6 @@ Display Responses                      | Displays responses from PiShock API.
 Event Handler                          | Activation
 -------------------------------------- | --------------------------------------
 Hit                                    | Getting Hit.
-IncomingMissile                        | When a locked-on missile is launched at your vehicle.
 Killed                                 | Dying.
 Suppressed                             | Getting Suppressed.
 Fired                                  | Firing your weapon.
