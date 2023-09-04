@@ -27,3 +27,8 @@ You are allowed to download the binaries and use them in your own mods, as long 
 * [Extension Reference](Extension-Reference)
 * [Requesting New Functions](Requesting-New-Functions)
 * [Changelog](https://github.com/TheCodeNugget/Arma3-PiShock/releases)
+
+## Known Issues
+* CBA Keybindings and Settings require a mission to be initialized to function properly. You can achieve this by opening up the editor.
+* Binding Multiple PiShock Commands to the same eventhandler will cause only one to execute.
+* The mod is not whitelisted by battleeye at this time, launch the game with BattlEye turned **off**.
