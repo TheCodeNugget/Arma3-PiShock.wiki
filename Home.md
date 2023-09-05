@@ -17,7 +17,7 @@ Download:
 
 ### For Addon-makers
 
-The primary intention of this mod is to integrate PiShocks to arma for local use. The In-game and Extension functions were written with that in mind. However, it is possible to trigger shocks remotely by using remoteExec. _**While measures were taken to ensure this only happens with the consent and allowance receiving party, please do not rely explicitly on the code alone.**_
+The primary intention of this mod is to integrate PiShocks to arma for local use. The In-game and Extension functions were written with that in mind. However, it is possible to trigger shocks remotely by using remoteExec. _**While measures were taken to ensure this only happens with the consent and permission of the receiving party, please do not rely explicitly on the code alone.**_
 
 Remote Execution feature for the [callExtension](https://community.bistudio.com/wiki/callExtension) command will be disabled while this mod is active. While highly unlikely, this may cause problems with other mods that use extensions. If you come across such an extension, let me know so they can be added to a list.
 
