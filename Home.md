@@ -9,7 +9,7 @@ You'll need a PiShock and a PiShock Account available [here](https://pishock.com
 
 Usage:
 * [Setup and Usage](Setup-and-Usage)
-* [Bugs and issues](https://github.com/TheCodeNugget/Arma3-PiShock/issues)
+* [Issues and Feature Requests](https://github.com/TheCodeNugget/Arma3-PiShock/issues)
 
 Download:
  * [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3024239355)
