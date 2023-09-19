@@ -25,7 +25,7 @@ See [Execution Return](Extension-Reference#execution-return) For further info
 ```rust
 ["arma3_pishock", "Shock", "Operation Succeeded."]
 ```
-See [Execution Return](Extension-Reference#execution-return) For further info
+See [Callback Return](Extension-Reference#callback-return) For further info
 
 # OPS:VIBRATE
 Sends a shock command to the PiShock API
